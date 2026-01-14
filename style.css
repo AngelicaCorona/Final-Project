@@ -1,0 +1,230 @@
+/* ==================== ESTILOS GENERALES ==================== */
+body {
+    font-family: 'Arial', sans-serif;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f5f5f5;
+}
+
+p {
+    line-height: 1.8;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ==================== HEADER ==================== */
+header {
+    background-color: #6a1185;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    font-family: 'Georgia', serif;
+    color: #ffffff;
+    margin: 0;
+}
+
+/* ==================== NAVEGACIÓN (usando FLEX) ==================== */
+nav {
+    background-color: #e3aff3;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav img {
+    width: 60px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #360558;
+}
+
+/* HOVER en navegación */
+nav a:hover {
+    color: white;
+    background-color: #6a1185;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+/* ==================== SKIP TO MAIN CONTENT ==================== */
+a[href="#main"] {
+    position: absolute;
+    top: -40px;
+    left: 10px;
+    background: #000;
+    color: #fff;
+    padding: 8px;
+    z-index: 100;
+}
+
+a[href="#main"]:focus {
+    top: 10px;
+}
+
+/* ==================== MAIN CONTENT ==================== */
+main {
+    background-color: #87ec83;
+    font-size: 18px;
+    padding: 20px;
+}
+
+/* ==================== FOOTER ==================== */
+footer {
+    background-color: #6a1185;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* ==================== INDEX.HTML - usando FLEX ==================== */
+.bands {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+}
+
+.bands .band {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #baffb7;
+    padding: 25px;
+    border-radius: 12px;
+    gap: 30px;
+    max-width: 1000px;
+}
+
+.band-photo {
+    width: 400px;
+    border-radius: 10px;
+    border: 3px solid #2b4f6d;
+    padding: 5px;
+}
+
+.band-logo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 3px solid #333;
+    padding: 5px;
+}
+
+.bands .band h3 {
+    font-size: 1.6rem;
+}
+
+.bands .band p {
+    max-width: 300px;
+    font-size: 1.1rem;
+}
+
+/* ==================== ALBUMS.HTML - usando GRID ==================== */
+.albums-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding: 20px;
+}
+
+.albums-text h2 {
+    color: #360558;
+    font-family: 'Georgia', serif;
+}
+
+.albums-text ul {
+    list-style: none;
+    padding: 0;
+}
+
+.albums-images {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.albums-images img {
+    border: 3px solid #2b4f6d;
+    padding: 5px;
+}
+
+/* nth-child en albums */
+.albums-images img:nth-child(even) {
+    border-radius: 50%;
+}
+
+.albums-images img:nth-child(odd) {
+    border-radius: 0;
+}
+
+/* HOVER en imágenes */
+img:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+/* ==================== SONGS.HTML - usando GRID ==================== */
+.songs-columns {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.songs-columns .band {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 30px;
+    background-color: hsl(202, 92%, 85%);
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.band-text h2 {
+    color: #360558;
+    font-family: 'Georgia', serif;
+}
+
+.band-text ul {
+    list-style: disc;
+    padding-left: 20px;
+}
+
+.band-images {
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.band-images img {
+    border: 3px solid #2b4f6d;
+    padding: 5px;
+}
+
+/* nth-child en songs */
+.band-images img:nth-child(odd) {
+    border-radius: 50%;
+}
+
+.band-images img:nth-child(even) {
+    border-radius: 0;
+}
